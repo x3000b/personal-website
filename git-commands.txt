@@ -1,0 +1,20 @@
+# أوامر Git لرفع الموقع على GitHub
+
+# 1. تهيئة مستودع Git (إذا لم يكن مهيأ)
+git init
+
+# 2. إضافة جميع الملفات
+git add .
+
+# 3. إنشاء commit أولي
+git commit -m "Initial commit: Personal website"
+
+# 4. إضافة remote origin
+git remote add origin https://github.com/x3000b/personal-website.git
+
+# 5. تغيير اسم الفرع إلى main
+git branch -M main
+
+# 6. رفع الكود إلى GitHub
+git push -u origin main
+
